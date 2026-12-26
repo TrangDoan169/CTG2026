@@ -808,7 +808,7 @@
     <div class="grid" style="margin-bottom:6px">
       <div class="fld">
         <label>Tên của bạn (hiển thị khi đang nhập ca để tránh làm trùng):</label>
-        <input type="text" id="cfgUser" placeholder="VD: Mai, Lan, Hùng...">
+        <input type="text" id="cfgUser" placeholder="VD: Mai, Lan, Hùng..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
       </div>
       <div class="fld" style="display:flex;align-items:flex-end">
         <button class="ok" onclick="saveCollaboratorName()" style="width:100%">💾 Lưu tên của tôi</button>
@@ -833,7 +833,7 @@
       <div class="grid">
         <div class="fld">
           <label>2. Gemini API Key (để tự đọc ảnh CTG):</label>
-          <input type="password" id="cfgApiKey" placeholder="AIzaSy...">
+          <input type="password" id="cfgApiKey" placeholder="AIzaSy..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
         <div class="fld">
           <label>3. Link Web App Apps Script (<code>.../exec</code>):</label>
@@ -848,11 +848,11 @@
         </div>
         <div class="fld">
           <label>4. Cỡ mẫu mục tiêu dự kiến (BI theo dõi):</label>
-          <input type="number" id="cfgTargetN" placeholder="VD: 250" value="250">
+          <input type="number" id="cfgTargetN" placeholder="VD: 250" value="250" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
         <div class="fld">
           <label>5. Mã PIN Admin của Trang (mặc định: 2025):</label>
-          <input type="password" id="cfgAdminPin" placeholder="Nhập mã PIN mới nếu muốn đổi">
+          <input type="password" id="cfgAdminPin" placeholder="Nhập mã PIN mới nếu muốn đổi" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         </div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
@@ -899,7 +899,7 @@
       <div class="stats" id="studyStatsBar"></div>
 
       <div class="toolbar">
-        <input type="text" id="studySearch" placeholder="🔍 Tìm Mã HSBA, Mã NC (NC_001...), Họ tên, Khoa, Địa chỉ, Người nhập..." oninput="renderStudyTable()">
+        <input type="text" id="studySearch" placeholder="🔍 Tìm Mã HSBA, Mã NC (NC_001...), Họ tên, Khoa, Địa chỉ, Người nhập..." oninput="renderStudyTable()" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         <select id="studyFilter" onchange="renderStudyTable()">
           <option value="all">Tất cả hồ sơ đã duyệt</option>
           <option value="free_to_claim">🆓 Ca đang rảnh (Chưa ai mở & Chưa xong — Chọn để nhập)</option>
@@ -940,7 +940,7 @@
         <button class="ghost sm admin-only" onclick="document.getElementById('mergeInput').click()">🤝 Gộp file từ máy bạn</button>
         <button class="danger sm admin-only" onclick="clearAllData()">🗑️ Xóa toàn bộ</button>
       </div>
-      <input type="file" id="mergeInput" accept=".json" style="display:none" onchange="mergeBackupJSON(event)">
+      <input type="file" id="mergeInput" accept=".json" style="display:none" onchange="mergeBackupJSON(event)" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
     </div>
   </div>
 
@@ -970,7 +970,7 @@
       <div class="stats" id="screenStatsBar"></div>
 
       <div class="toolbar">
-        <input type="text" id="screenSearch" placeholder="🔍 Tìm Mã HSBA, Họ tên, Khoa, Địa chỉ, Yếu tố nguy cơ, Ghi chú..." oninput="renderScreenTable()">
+        <input type="text" id="screenSearch" placeholder="🔍 Tìm Mã HSBA, Họ tên, Khoa, Địa chỉ, Yếu tố nguy cơ, Ghi chú..." oninput="renderScreenTable()" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         <select id="screenFilter" onchange="renderScreenTable()">
           <option value="all">Tất cả danh sách sàng lọc</option>
           <option value="pending">🔍 Chưa tra HSBA (Chờ sàng lọc)</option>
@@ -1193,7 +1193,7 @@
     <div class="tab-body">
       <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:9px;padding:11px;margin-bottom:11px">
         <div style="font-weight:700;color:var(--info);margin-bottom:6px">Cách 1: Chọn trực tiếp file Excel (.xlsx / .xls / .csv) xuất từ Bệnh viện</div>
-        <input type="file" id="excelScreenFileInput" accept=".xlsx,.xls,.csv" onchange="handleExcelScreenFile(event)" style="background:#fff">
+        <input type="file" id="excelScreenFileInput" accept=".xlsx,.xls,.csv" onchange="handleExcelScreenFile(event)" style="background:#fff" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
         <div class="hint" style="margin-top:5px;line-height:1.45">
           ✨ <b>Không quan trọng cột nằm ở vị trí nào:</b> App tự tra tiêu đề hoặc nhận diện nội dung để điền đúng: <b>Mã HSBA, Họ tên, Khoa</b> (trống → tự điền <i>"Khoa sinh"</i>), <b>Địa chỉ, Năm sinh, Ngày vào viện</b> và đưa <b>Chẩn đoán vào viện</b> thẳng vào cột <i>Ghi nhận trên HSBA &amp; Nguy cơ</i> (tự bật dấu <i>⚠️ Có nguy cơ</i> nếu có).
         </div>
@@ -1202,7 +1202,7 @@
       <div class="hint" style="margin-bottom:5px;color:var(--txt);line-height:1.4">
         <b>Cách 2:</b> Copy &amp; Dán các cột từ Excel (kèm dòng tiêu đề hoặc không đều được — app tự ghép đúng cột):
       </div>
-      <textarea id="bulkTextarea" rows="5" oninput="previewBulkImport()" placeholder="Dán vùng dữ liệu từ Excel vào đây..."></textarea>
+      <textarea id="bulkTextarea" rows="5" oninput="previewBulkImport()" placeholder="Dán vùng dữ liệu từ Excel vào đây..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
       <div id="bulkPreviewWrap" style="margin-top:10px;display:none"></div>
     </div>
     <div class="modal-footer">
@@ -1240,8 +1240,8 @@
         <div class="fld">
           <label>Năm sinh (4 số) / Ngày nhập viện</label>
           <div style="display:flex;gap:6px">
-            <input type="number" id="scr_namsinh" placeholder="1997" min="1965" max="2015" style="width:42%">
-            <input type="date" id="scr_ngaynv" style="width:58%">
+            <input type="number" id="scr_namsinh" placeholder="1997" min="1965" max="2015" style="width:42%" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+            <input type="date" id="scr_ngaynv" style="width:58%" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
           </div>
         </div>
       </div>
@@ -1352,7 +1352,7 @@
           <div style="flex:1;min-width:240px">
             <div style="font-weight:800;color:var(--pri-dark);margin-bottom:4px">📸 Chụp hoặc chọn ảnh đoạn CTG Nhóm II sớm nhất (≥ 30 phút)</div>
             <div class="hint" style="margin-bottom:10px">Hệ thống hỗ trợ điền gợi ý ban đầu (nhãn <b>✨ Gợi ý tự động</b>). Kiểm tra lại và sửa trực tiếp ô nào chưa chuẩn — toàn bộ biến ACOG 2025 (<code>HIGH_RISK</code>, <code>PROTECTIVE</code>, <code>B17.1–B17.11</code>) tự cập nhật ngay!</div>
-            <input type="file" id="tabBFileInput" accept="image/*" style="display:none" onchange="handleTabBImageUpload(event)">
+            <input type="file" id="tabBFileInput" accept="image/*" style="display:none" onchange="handleTabBImageUpload(event)" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
             <button id="btnTabBUpload" onclick="triggerTabBUpload()">📷 Chụp / Chọn ảnh CTG cho HSBA này</button>
             <div id="tabBAiLoading" style="display:none;margin-top:8px;color:var(--pri-dark);font-weight:700;align-items:center;gap:8px">
               <span class="spinner"></span> <span id="tabBAiStatus">Đang phân tích biểu đồ CTG...</span>
@@ -1364,7 +1364,7 @@
 
         <div class="verify-bar admin-only" id="verifyBarB" style="display:none">
           <label class="verify-label">
-            <input type="checkbox" id="chkVerifyB" onchange="onVerifyBChange()">
+            <input type="checkbox" id="chkVerifyB" onchange="onVerifyBChange()" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
             <span>✅ Trưởng nhóm (TRANG ĐOÀN) đã đối chiếu băng CTG giấy & duyệt chuẩn Phần B</span>
           </label>
           <span class="hint" id="verifyHintB">Chỉ tài khoản Admin (TRANG ĐOÀN) mới được tích xác nhận duyệt chuẩn Phần B</span>
@@ -1408,7 +1408,7 @@
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
         <label class="admin-only final-lock-label">
-          <input type="checkbox" id="chkFinalLock" style="width:18px;height:18px;min-height:auto">
+          <input type="checkbox" id="chkFinalLock" style="width:18px;height:18px;min-height:auto" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
           <span>🔐 Chốt khóa hồ sơ (Cộng sự chỉ xem)</span>
         </label>
         <button class="ghost" onclick="closeEditor()">Đóng</button>
@@ -1941,9 +1941,7 @@ function normalizeDateValue(val) {
   }
   const s = String(val).trim();
   if (!s) return '';
-  // Already YYYY-MM-DD
   if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
-  // ISO string from Google Sheets (e.g., 2026-11-14T17:00:00.000Z)
   if (/^\d{4}-\d{2}-\d{2}T/.test(s)) {
     const d = new Date(s);
     if (!Number.isNaN(d.getTime())) {
@@ -1952,7 +1950,6 @@ function normalizeDateValue(val) {
     }
     return s.slice(0, 10);
   }
-  // DD/MM/YYYY or D/M/YY (with optional time tail, supports 2-digit Excel years)
   const dmy = s.match(/^(\d{1,2})[\/\-\.](\d{1,2})[\/\-\.](\d{2}|\d{4})(?:\s|$|T)/);
   if (dmy) {
     const day = Number(dmy[1]), mon = Number(dmy[2]);
@@ -1965,12 +1962,10 @@ function normalizeDateValue(val) {
       return `${yr}-${String(day).padStart(2, '0')}-${String(mon).padStart(2, '0')}`;
     }
   }
-  // YYYY/M/D
-  const ymd = s.match(/^(\d{4})[\/\-\.](\d{1,2})[\/\-\.](\d{1,2})/);
+  const ymd = s.match(/^(\d{4})[\/\-\.](\d{1,2})[\/\-\.](\d{1,2})(?:\s|$|T)/);
   if (ymd) {
     return `${ymd[1]}-${String(ymd[2]).padStart(2, '0')}-${String(ymd[3]).padStart(2, '0')}`;
   }
-  // Excel numeric serial date (e.g., 46341)
   if (/^\d{5}(\.\d+)?$/.test(s)) {
     const serial = Math.floor(Number(s));
     const utcMs = Date.UTC(1899, 11, 30) + serial * 86400000;
@@ -1979,7 +1974,7 @@ function normalizeDateValue(val) {
       return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`;
     }
   }
-  return s;
+  return '';
 }
 
 function normalizeTimeValue(val) {
@@ -2063,8 +2058,8 @@ function extractBirthYear(val) {
 function detectLivingAreaFromText(addr) {
   if (!addr) return null;
   const low = addr.toLowerCase();
-  if (/\b(xã|thôn|huyện)\b/.test(low)) return 1;
-  if (/\b(phường|quận|thị xã|thành phố)\b/.test(low)) return 0;
+  if (/\b(xã|thôn|huyện|ấp|bản|buôn|làng|xóm)\b/.test(low)) return 1;
+  if (/\b(phường|quận|thị trấn|thị xã|thành phố|tp\.?|khu phố|kp\.?)\b/.test(low)) return 0;
   return null;
 }
 
@@ -2832,15 +2827,35 @@ function buildCloudFlatRow(rec) {
   return mapObjectKeysToSpss(rawRow);
 }
 
-async function applyCloudRowsToLocal(cloudRows) {
+const recentLocalMutations = {};
+let lastClearAllAt = 0;
+
+function markLocalMutation(rec) {
+  if (!rec) return;
+  const now = Date.now();
+  if (rec.uid) recentLocalMutations[rec.uid] = now;
+  const h = (rec.data?.ma_hsba || '').trim().toLowerCase();
+  if (h) recentLocalMutations['hsba:' + h] = now;
+}
+
+function isRecentlyMutatedLocally(uid, hsba) {
+  const now = Date.now();
+  if (uid && recentLocalMutations[uid] && (now - recentLocalMutations[uid] < 30000)) return true;
+  const key = 'hsba:' + String(hsba || '').trim().toLowerCase();
+  if (hsba && recentLocalMutations[key] && (now - recentLocalMutations[key] < 30000)) return true;
+  return false;
+}
+
+async function applyCloudRowsToLocal(cloudRows, sourceType = 'screening') {
   if (!Array.isArray(cloudRows)) return 0;
   let cnt = 0;
   for (const rawCrow of cloudRows) {
     const crow = mapObjectKeysFromSpss(rawCrow);
     const hsba = String(crow.ma_hsba || '').trim();
     const uid = String(crow.uid || '').trim();
-    const normCloudStatus = normalizeScreenStatus(crow.screen_status, 'approved');
+    if (isRecentlyMutatedLocally(uid, hsba)) continue;
 
+    const normCloudStatus = normalizeScreenStatus(crow.screen_status, 'approved');
     let idx = records.findIndex(r => (uid && r.uid === uid) || (hsba && (r.data.ma_hsba || '').trim().toLowerCase() === hsba.toLowerCase()));
     const clean = normalizeData(crow);
 
@@ -2850,7 +2865,10 @@ async function applyCloudRowsToLocal(cloudRows) {
         if (crow.editing_at !== undefined) records[idx].editing_at = String(crow.editing_at || '');
         continue;
       }
-      // Overwrite fields present on Cloud Sheet even if cleared to "" or null so stale values are wiped cleanly
+      if (sourceType === 'main' && normalizeScreenStatus(records[idx].screen_status) !== 'approved') {
+        continue;
+      }
+
       const merged = { ...records[idx].data };
       Object.keys(clean).forEach(k => {
         const spssKey = SPSS_COL_MAP[k] || k;
@@ -2863,8 +2881,7 @@ async function applyCloudRowsToLocal(cloudRows) {
       });
       records[idx].data = normalizeData(merged);
 
-      // Always sync normalized screen_status from Cloud Sheet
-      if (Object.prototype.hasOwnProperty.call(rawCrow, 'QA_TrangThaiSangLoc') || Object.prototype.hasOwnProperty.call(rawCrow, 'screen_status')) {
+      if (sourceType !== 'main' && (Object.prototype.hasOwnProperty.call(rawCrow, 'QA_TrangThaiSangLoc') || Object.prototype.hasOwnProperty.call(rawCrow, 'screen_status'))) {
         records[idx].screen_status = normCloudStatus;
       }
       if (crow.screen_reason !== undefined) records[idx].screen_reason = String(crow.screen_reason || '');
@@ -2940,8 +2957,8 @@ async function postToCloudAndSync(payload, offlineUidToQueue) {
       }
     }
     if (json && (Array.isArray(json.screeningRows) || Array.isArray(json.rows))) {
-      if (Array.isArray(json.screeningRows)) await applyCloudRowsToLocal(json.screeningRows);
-      if (Array.isArray(json.rows)) await applyCloudRowsToLocal(json.rows);
+      if (Array.isArray(json.screeningRows)) await applyCloudRowsToLocal(json.screeningRows, 'screening');
+      if (Array.isArray(json.rows)) await applyCloudRowsToLocal(json.rows, 'main');
       renderAllViews();
     }
     if (offlineUidToQueue) removeFromOfflineQueue(offlineUidToQueue);
@@ -2999,6 +3016,7 @@ async function sendCaseLockAction(rec, actionType) {
 async function pullFromCloud(silent) {
   const syncUrl = (safeLocal.get('ctg_sync_url') || '').trim();
   if (!syncUrl || isSyncingNow) return;
+  const pullStartedAt = Date.now();
   isSyncingNow = true;
   if (!silent) setSyncStatus('syncing', 'Đang tải mới nhất...');
 
@@ -3023,6 +3041,7 @@ async function pullFromCloud(silent) {
     }
 
     const res = await fetch(syncUrl);
+    if (pullStartedAt < lastClearAllAt) return;
     const rawText = await res.text();
     if (rawText.trim().startsWith('<')) {
       setSyncStatus('offline', 'Lỗi quyền Apps Script (chưa chọn Bất kỳ ai)');
@@ -3030,10 +3049,11 @@ async function pullFromCloud(silent) {
       return;
     }
     const json = JSON.parse(rawText);
+    if (pullStartedAt < lastClearAllAt) return;
     let cnt = 0;
-    if (Array.isArray(json.screeningRows)) cnt += await applyCloudRowsToLocal(json.screeningRows);
+    if (Array.isArray(json.screeningRows)) cnt += await applyCloudRowsToLocal(json.screeningRows, 'screening');
     const cloudRows = json.rows || [];
-    cnt = await applyCloudRowsToLocal(cloudRows) || cnt;
+    cnt = await applyCloudRowsToLocal(cloudRows, 'main') || cnt;
     renderAllViews();
     const nowStr = new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
     setSyncStatus('ok', `Đã đồng bộ (${nowStr})`);
@@ -3130,90 +3150,69 @@ function matchHeaderKey(rawCell) {
   if (/^(ma|so)\s*(hsba|benh\s*an|ba|ho\s*so(\s*benh\s*an)?|hs|luu\s*tru|y\s*te|bn|benh\s*nhan|vao\s*vien|dieu\s*tri)$/.test(h) || h === 'id mahsba' || h === 'mahsba') return 'hsba';
   if (/^(ho\s*(va\s*)?ten|ten\s*(bn|benh\s*nhan|san\s*phu)|san\s*phu|benh\s*nhan|id\s*hotensanphu)$/.test(h)) return 'hoten';
   if (/^(khoa(\s*dieu\s*tri|\s*phong|\s*sinh)?|ten\s*khoa|buong\s*khoa|id\s*khoa)$/.test(h)) return 'khoa';
-  if (/^(dia\s*chi(\s*lien\s*he|\s*thuong\s*tru|\s*tam\s*tru)?|noi\s*o|ho\s*khau|cho\s*o|a3a\s*diachinguyenvan)$/.test(h)) return 'diachi';
+  if (/^(dia\s*chi(\s*lien\s*he|\s*thuong\s*tru|\s*tam\s*tru)?|noi\s*o|ho\s*khau|cho\s*o|phuong(\s*xa)?|xa(\s*phuong)?|quan(\s*huyen)?|huyen(\s*quan)?|tinh(\s*tp|\s*thanh\s*pho)?|thanh\s*pho|a3a\s*diachinguyenvan)$/.test(h)) return 'diachi';
   if (/^(nam\s*sinh|ngay(\s*thang\s*nam)?\s*sinh|ns|dob|id\s*namsinhme)$/.test(h)) return 'namsinh';
   if (/^(tuoi|tuoi\s*me|a1\s*tuoime)$/.test(h)) return 'tuoi';
-  if (/^(ngay\s*(nhap|vao)\s*vien|ngay\s*(vao|nv|vv|dieu\s*tri)|thoi\s*gian\s*(nhap|vao)\s*vien|id\s*ngaynhapvien)$/.test(h)) return 'ngaynv';
-  if (/^(chan\s*doan(\s*vao\s*vien|\s*luc\s*vao|\s*nhap\s*vien|\s*chinh|\s*ban\s*dau|\s*ra\s*vien)?|benh\s*(chinh|kem\s*theo)|ly\s*do\s*vao\s*vien|qa\s*chandoanvaovien)$/.test(h)) return 'chandoan';
-  if (/^(yeu\s*to\s*nguy\s*co|nguy\s*co|qa\s*chitietyeutonguyco)$/.test(h)) return 'nguyco';
+  if (/^(ngay\s*(nhap|vao)\s*vien|ngay\s*(vao|nv|vv|dieu\s*tri|dt)|thoi\s*gian\s*(nhap|vao)\s*vien|id\s*ngaynhapvien)$/.test(h)) return 'ngaynv';
+  if (/^(chan\s*doan(\s*vao\s*vien|\s*luc\s*vao|\s*nhap\s*vien|\s*chinh|\s*ban\s*dau|\s*ra\s*vien|\s*vv|\s*rv)?|benh\s*(chinh|kem\s*theo)|ly\s*do\s*vao\s*vien|ghi\s*nhan\s*tren\s*hsba|yeu\s*to\s*nguy\s*co|nguy\s*co|qa\s*chandoanvaovien|qa\s*chitietyeutonguyco)$/.test(h)) return 'chandoan';
   return null;
 }
 
 // Tự nhận diện cột thông minh ngay cả khi dán dữ liệu không kèm dòng tiêu đề & bất kể thứ tự cột
 function inferRowWithoutHeaders(cells) {
   const out = { hsba: '', hoten: '', khoa: '', diachi: '', namsinh: null, ngaynv: '', chandoan: '' };
+  const addrParts = [];
+  const diagParts = [];
   const remaining = [];
 
   cells.forEach((raw, idx) => {
     const val = String(raw ?? '').trim();
     if (!val) return;
-
-    // Bỏ qua cột STT nhỏ ở đầu dòng
     if (idx === 0 && /^\d{1,3}$/.test(val) && cells.length > 2) return;
 
-    // Mã HSBA (chuỗi mã 4-20 ký tự chứa >= 4 chữ số, không phải năm sinh 1950-2015)
     if (!out.hsba && /^[A-Za-z0-9\-\/\.]{4,22}$/.test(val) && (val.match(/\d/g) || []).length >= 4 && !/^(19[5-9]\d|20[0-1]\d)$/.test(val)) {
       out.hsba = val;
       return;
     }
-
-    // Năm sinh (4 số 1955..2012 hoặc ngày sinh có năm <= 2012)
     if (out.namsinh == null) {
-      if (/^(19[5-9]\d|20[0-1]\d)$/.test(val)) {
-        out.namsinh = Number(val);
-        return;
-      }
+      if (/^(19[5-9]\d|20[0-1]\d)$/.test(val)) { out.namsinh = Number(val); return; }
       const dBirth = normalizeDateValue(val);
-      if (/^(19[5-9]\d|20[0-1]\d)-\d{2}-\d{2}$/.test(dBirth)) {
-        out.namsinh = Number(dBirth.slice(0, 4));
-        return;
-      }
+      if (/^(19[5-9]\d|20[0-1]\d)-\d{2}-\d{2}$/.test(dBirth)) { out.namsinh = Number(dBirth.slice(0, 4)); return; }
     }
-
-    // Ngày nhập viện (ngày hợp lệ 2018..2035)
     if (!out.ngaynv) {
       const dNv = normalizeDateValue(val);
-      if (/^20(1[8-9]|[2-3]\d)-\d{2}-\d{2}$/.test(dNv)) {
-        out.ngaynv = dNv;
-        return;
-      }
+      if (/^20(1[8-9]|[2-3]\d)-\d{2}-\d{2}$/.test(dNv)) { out.ngaynv = dNv; return; }
     }
-
-    // Khoa
     if (!out.khoa && /^(khoa|phòng|buồng)\b/i.test(val) && val.length <= 45) {
       out.khoa = val;
       return;
     }
-
     remaining.push(val);
   });
 
-  const diagRx = /(thai|tuần|chuyển\s*dạ|theo\s*dõi|con\s*so|con\s*rạ|nguy\s*cơ|vmc|vết\s*mổ|tsg|tiền\s*sản|ối|ngôi|đau\s*bụng|ra\s*huyết|mổ\s*lấy|ctg|fgr|đtđ|đái\s*tháo)/i;
-  const addrRx = /(\b(phường|xã|quận|huyện|tỉnh|thành\s*phố|tp\.?|thôn|tổ|đường|kiệt|hẻm)\b|đà\s*nẵng|quảng\s*nam|huế|quảng\s*ngãi|hòa\s*vang|hải\s*châu|thanh\s*khê|sơn\s*trà|ngũ\s*hành\s*sơn|liên\s*chiểu|cẩm\s*lệ)/i;
+  const diagRx = /(thai|tuần|\d{2}w\d?d?|chuyển\s*dạ|theo\s*dõi|con\s*so|con\s*rạ|nguy\s*cơ|vmc|vết\s*mổ|tsg|tiền\s*sản|ối|ngôi|đau\s*bụng|ra\s*huyết|mổ\s*lấy|ctg|fgr|đtđ|đái\s*tháo|viêm\s*gan|sinh\s*đẻ|không\s*xác\s*định)/i;
+  const addrRx = /(\b(phường|xã|quận|huyện|tỉnh|thành\s*phố|tp\.?|thôn|tổ|kp\.?|khu\s*phố|đường|kiệt|hẻm)\b|đà\s*nẵng|quảng\s*nam|quảng\s*ninh|huế|quảng\s*ngãi|hòa\s*vang|hải\s*châu|thanh\s*khê|sơn\s*trà|ngũ\s*hành\s*sơn|liên\s*chiểu|cẩm\s*lệ)/i;
 
   remaining.forEach(val => {
-    if (!out.chandoan && diagRx.test(val)) {
-      out.chandoan = val;
-    } else if (!out.diachi && addrRx.test(val) && !diagRx.test(val)) {
-      out.diachi = val;
-    } else if (!out.hoten && !/\d/.test(val) && val.split(/\s+/).length >= 2 && val.split(/\s+/).length <= 6 && !diagRx.test(val) && !addrRx.test(val)) {
+    if (diagRx.test(val)) {
+      diagParts.push(val);
+    } else if (addrRx.test(val)) {
+      addrParts.push(val);
+    } else if (!out.hoten && !/\d/.test(val) && !/[\/·]/.test(val) && val.split(/\s+/).length >= 2 && val.split(/\s+/).length <= 6) {
       out.hoten = val;
-    } else if (!out.chandoan) {
-      out.chandoan = val;
-    } else if (!out.diachi) {
-      out.diachi = val;
     } else {
-      out.chandoan += ' · ' + val;
+      diagParts.push(val);
     }
   });
 
+  out.diachi = addrParts.join(', ');
+  out.chandoan = diagParts.join(' · ');
   if (!out.khoa) out.khoa = 'Khoa sinh';
   return out;
 }
 
 function parseRowsMatrixSmart(matrix) {
   if (!Array.isArray(matrix) || !matrix.length) return [];
-
   let headerRowIdx = -1;
   let colMap = {};
 
@@ -3223,12 +3222,13 @@ function parseRowsMatrixSmart(matrix) {
     let hits = 0;
     row.forEach((cell, cIdx) => {
       const key = matchHeaderKey(cell);
-      if (key && tempMap[key] === undefined) {
-        tempMap[key] = cIdx;
+      if (key) {
+        if (!tempMap[key]) tempMap[key] = [];
+        tempMap[key].push(cIdx);
         hits++;
       }
     });
-    if (hits >= 2 || tempMap.hsba !== undefined) {
+    if (hits >= 2 || (tempMap.hsba && tempMap.hsba.length)) {
       headerRowIdx = rIdx;
       colMap = tempMap;
       break;
@@ -3244,20 +3244,22 @@ function parseRowsMatrixSmart(matrix) {
 
     let item;
     if (headerRowIdx !== -1) {
-      const getCol = k => (colMap[k] !== undefined ? String(r[colMap[k]] ?? '').trim() : '');
-      const hsba = getCol('hsba');
+      const getFirst = k => (colMap[k] && colMap[k].length ? String(r[colMap[k][0]] ?? '').trim() : '');
+      const getJoined = (k, sep) => (colMap[k] || []).map(idx => String(r[idx] ?? '').trim()).filter(Boolean).join(sep);
+
+      const hsba = getFirst('hsba');
       if (!hsba || matchHeaderKey(hsba) === 'hsba') continue;
-      const hoten = getCol('hoten');
-      const khoa = getCol('khoa') || 'Khoa sinh';
-      const diachi = getCol('diachi');
-      const ngaynv = normalizeDateValue(getCol('ngaynv'));
-      let namsinh = extractBirthYear(getCol('namsinh'));
-      if (namsinh == null && colMap.tuoi !== undefined) {
-        const ageNum = numOrNull(getCol('tuoi'));
+      const hoten = getFirst('hoten');
+      const khoa = getFirst('khoa') || 'Khoa sinh';
+      const diachi = getJoined('diachi', ', ');
+      const ngaynv = normalizeDateValue(getFirst('ngaynv'));
+      let namsinh = extractBirthYear(getFirst('namsinh'));
+      if (namsinh == null && colMap.tuoi && colMap.tuoi.length) {
+        const ageNum = numOrNull(getFirst('tuoi'));
         const refYr = ngaynv ? Number(ngaynv.slice(0, 4)) : new Date().getFullYear();
         if (ageNum != null && ageNum >= 13 && ageNum <= 55) namsinh = refYr - Math.floor(ageNum);
       }
-      const chandoan = [getCol('chandoan'), getCol('nguyco')].filter(Boolean).join(' · ');
+      const chandoan = getJoined('chandoan', ' · ');
       item = { hsba, hoten, khoa, diachi, namsinh, ngaynv, chandoan };
     } else {
       item = inferRowWithoutHeaders(r);
@@ -3265,11 +3267,7 @@ function parseRowsMatrixSmart(matrix) {
     }
 
     const riskEval = analyzeAdmissionDiagnosisRisk(item.chandoan);
-    parsed.push({
-      ...item,
-      has_risk: riskEval.hasRisk ? 1 : 0,
-      risk_tags: riskEval.matchedLabels
-    });
+    parsed.push({ ...item, has_risk: riskEval.hasRisk ? 1 : 0, risk_tags: riskEval.matchedLabels });
   }
   return parsed;
 }
@@ -3379,14 +3377,42 @@ async function processBulkImport() {
       return;
     }
 
-    const existingSet = new Set(records.map(r => (r.data.ma_hsba || '').trim().toLowerCase()).filter(Boolean));
-    let added = 0, dup = 0, autoRiskCnt = 0;
-    const newlyAddedRecs = [];
+    const existingByHsba = new Map();
+    records.forEach(r => {
+      const k = (r.data.ma_hsba || '').trim().toLowerCase();
+      if (k) existingByHsba.set(k, r);
+    });
+
+    let added = 0, updated = 0, autoRiskCnt = 0;
+    const syncedRecs = [];
 
     for (const item of parsedRows) {
-      if (existingSet.has(item.hsba.toLowerCase())) { dup++; continue; }
-      existingSet.add(item.hsba.toLowerCase());
+      const key = item.hsba.toLowerCase();
       if (item.has_risk) autoRiskCnt++;
+
+      if (existingByHsba.has(key)) {
+        const ex = existingByHsba.get(key);
+        ex.data = normalizeData({
+          ...ex.data,
+          ho_ten: item.hoten || ex.data.ho_ten,
+          khoa: item.khoa || ex.data.khoa || 'Khoa sinh',
+          dia_chi: item.diachi || ex.data.dia_chi,
+          nam_sinh: item.namsinh != null ? item.namsinh : ex.data.nam_sinh,
+          ngay_nhap_vien: item.ngaynv || ex.data.ngay_nhap_vien
+        });
+        if (item.chandoan) {
+          ex.risk_detail = item.chandoan;
+          if (item.has_risk) ex.has_risk = 1;
+        }
+        if (ex.screen_note && ex.screen_note.includes(' · ') && normalizeScreenStatus(ex.screen_status) !== 'excluded') {
+          ex.screen_note = '';
+        }
+        markLocalMutation(ex);
+        await dbPut(ex);
+        syncedRecs.push(ex);
+        updated++;
+        continue;
+      }
 
       const rec = {
         uid: 'case_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
@@ -3414,9 +3440,11 @@ async function processBulkImport() {
           ngay_nhap_vien: item.ngaynv
         })
       };
+      markLocalMutation(rec);
       await dbPut(rec);
       records.push(rec);
-      newlyAddedRecs.push(rec);
+      existingByHsba.set(key, rec);
+      syncedRecs.push(rec);
       added++;
     }
 
@@ -3424,10 +3452,10 @@ async function processBulkImport() {
     document.getElementById('bulkModal').style.display = 'none';
     switchMode('screen');
     renderAllViews();
-    showToast(`✅ Đã nạp ${added} HSBA mới${autoRiskCnt ? ` (tự phát hiện ${autoRiskCnt} ca có nguy cơ)` : ''}${dup ? ` · bỏ qua ${dup} ca trùng` : ''}!`);
+    showToast(`✅ Đã nạp ${added} mới · cập nhật ${updated} ca cũ${autoRiskCnt ? ` (tự phát hiện ${autoRiskCnt} ca có nguy cơ)` : ''}!`);
 
-    if (newlyAddedRecs.length && safeLocal.get('ctg_sync_url')) {
-      postToCloudAndSync({ action: 'bulk_upsert', rows: newlyAddedRecs.map(buildCloudFlatRow) }, null);
+    if (syncedRecs.length && safeLocal.get('ctg_sync_url')) {
+      postToCloudAndSync({ action: 'bulk_upsert', rows: syncedRecs.map(buildCloudFlatRow) }, null);
     }
   } finally {
     btn.disabled = false;
@@ -3621,26 +3649,28 @@ async function quickScreenAction(uid, action) {
     rec.screen_reason = '';
     if (!rec.data.khoa) rec.data.khoa = 'Khoa sinh';
     if (!rec.data.ma_nc) rec.data.ma_nc = nextResearchCode();
-    // Tự động tính Tuổi mẹ (A1) từ Năm sinh và Phân nhóm địa chỉ (A3) từ Địa chỉ ngay khi duyệt
     rec.data = normalizeData(rec.data);
+    markLocalMutation(rec);
     await dbPut(rec);
     renderAllViews();
     showToast(`✅ Đã duyệt ${rec.data.ma_hsba} → ${rec.data.ma_nc}${rec.found_via_paper ? ' (Phát hiện qua HS giấy!)' : ''}`);
-    if (safeLocal.get('ctg_sync_url')) pushRecordToCloud(rec);
+    if (safeLocal.get('ctg_sync_url')) await pushRecordToCloud(rec);
   } else if (action === 'to_paper') {
     rec.screen_status = 'paper_check';
     rec.has_risk = 1;
+    markLocalMutation(rec);
     await dbPut(rec);
     renderAllViews();
     showToast(`📄 Đã chuyển ${rec.data.ma_hsba} sang Chờ rút hồ sơ giấy!`);
-    if (safeLocal.get('ctg_sync_url')) pushRecordToCloud(rec);
+    if (safeLocal.get('ctg_sync_url')) await pushRecordToCloud(rec);
   } else if (action === 'paper_to_exclude') {
     rec.screen_status = 'excluded';
     rec.screen_reason = 'CTG Nhóm I bình thường thật sự (đã đối chiếu HS giấy)';
+    markLocalMutation(rec);
     await dbPut(rec);
     renderAllViews();
     showToast(`❌ Đã xác nhận Nhóm I thật sự & loại ${rec.data.ma_hsba} vào STROBE.`);
-    if (safeLocal.get('ctg_sync_url')) pushRecordToCloud(rec);
+    if (safeLocal.get('ctg_sync_url')) await pushRecordToCloud(rec);
   } else if (action === 'undo_approve' || action === 'undo_to_pending') {
     const prevStatus = rec.screen_status;
     rec.screen_status = 'pending';
@@ -3648,6 +3678,7 @@ async function quickScreenAction(uid, action) {
     if (prevStatus === 'approved') {
       rec.data.ma_nc = '';
     }
+    markLocalMutation(rec);
     await dbPut(rec);
     renderAllViews();
     showToast(
@@ -3655,7 +3686,7 @@ async function quickScreenAction(uid, action) {
         ? `↩️ Đã hủy duyệt ${rec.data.ma_hsba} — Rút khỏi Danh sách nhập liệu và đưa về Chờ sàng lọc!`
         : `↩️ Đã hoàn tác ${rec.data.ma_hsba} về trạng thái Chờ sàng lọc!`
     );
-    if (safeLocal.get('ctg_sync_url')) pushRecordToCloud(rec);
+    if (safeLocal.get('ctg_sync_url')) await pushRecordToCloud(rec);
   }
 }
 
@@ -4355,12 +4386,12 @@ function buildFormGrids() {
       let ctrl = '';
       if (f.type === 'select') {
         const opts = f.opts.map(o => `<option value="${o[0]}">${esc(o[1])}</option>`).join('');
-        ctrl = `<select id="f_${f.id}" onchange="onFieldInput('${f.id}')"><option value="">-- Chưa chọn --</option>${opts}</select>`;
+        ctrl = `<select id="f_${f.id}" autocomplete="off" onchange="onFieldInput('${f.id}')"><option value="">-- Chưa chọn --</option>${opts}</select>`;
       } else {
         const step = (f.id === 'A5' || f.id === 'D1' || f.id === 'D8_afi' || f.id === 'E4_gio_vo_oi' || f.id === 'E6_nhietdo') ? 'step="0.1"' : 'step="1"';
         const minMax = (f.min != null ? `min="${f.min}" ` : '') + (f.max != null ? `max="${f.max}" ` : '');
         const ph = f.placeholder ? `placeholder="${esc(f.placeholder)}"` : '';
-        ctrl = `<input type="${f.type}" id="f_${f.id}" ${step} ${minMax} ${ph} oninput="onFieldInput('${f.id}')" onchange="onFieldInput('${f.id}')">`;
+        ctrl = `<input type="${f.type}" id="f_${f.id}" name="fld_${f.id}_${Date.now()}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ${step} ${minMax} ${ph} oninput="onFieldInput('${f.id}')" onchange="onFieldInput('${f.id}')">`;
       }
       const dupBox = f.id === 'ma_hsba' ? `<div class="dup-alert" id="edDupAlert"></div>` : '';
       return `<div class="fld">
@@ -5361,18 +5392,25 @@ function deleteRecord(uid) {
 
 function clearAllData() {
   if (!isAdminUnlocked) { alert('🔒 Chỉ Admin TRANG ĐOÀN mới được xóa toàn bộ dữ liệu!'); return; }
-  if (!records.length) { showToast('Danh sách hiện đang trống.'); return; }
+  if (!records.length && !safeLocal.get('ctg_sync_url')) { showToast('Danh sách hiện đang trống.'); return; }
 
   openConfirmDeleteModal({
     title: '🚨 CẢNH BÁO: XÓA TOÀN BỘ DỮ LIỆU',
-    question: `Bạn có chắc chắn muốn XÓA SẠCH toàn bộ ${records.length} hồ sơ trên máy này không?`,
-    targetHtml: `Tổng số hồ sơ sẽ bị xóa: ${records.length} ca (bao gồm cả danh sách Lọc HSBA & Hồ sơ đã duyệt)`,
-    noteHtml: '⚠️ <b>Cảnh báo quan trọng:</b> Thao tác này xóa bộ nhớ đệm trên máy này (dữ liệu đã đồng bộ lên Google Sheet nhóm vẫn an toàn và sẽ tải lại khi đồng bộ). Hãy sao lưu trước nếu đang dùng offline!',
+    question: `Bạn có chắc chắn muốn XÓA SẠCH toàn bộ ${records.length} hồ sơ trên cả máy này và Google Sheet nhóm không?`,
+    targetHtml: `Tổng số hồ sơ sẽ bị xóa vĩnh viễn: ${records.length} ca (bao gồm cả danh sách Lọc HSBA & Hồ sơ đã duyệt)`,
+    noteHtml: '⚠️ <b>Cảnh báo quan trọng:</b> Thao tác này sẽ xóa sạch dữ liệu trên cả thiết bị hiện tại lẫn kho Google Sheet của nhóm để không bị tải lại khi tự đồng bộ. Hãy xuất Excel/JSON sao lưu trước nếu cần!',
     onConfirm: async () => {
+      lastClearAllAt = Date.now();
       for (const r of records) await dbDelete(r.uid);
       records = [];
+      safeLocal.remove('ctg_offline_queue');
       renderAllViews();
-      showToast('🗑️ Đã xóa sạch toàn bộ dữ liệu trên máy.');
+      if (safeLocal.get('ctg_sync_url')) {
+        const ok = await postToCloudAndSync({ action: 'clear_all' }, null);
+        showToast(ok ? '🗑️ Đã xóa sạch toàn bộ dữ liệu trên máy và Google Sheet nhóm!' : '⚠️ Đã xóa trên máy, nhưng chưa kết nối được mạng để xóa trên Google Sheet.');
+      } else {
+        showToast('🗑️ Đã xóa sạch toàn bộ dữ liệu trên máy.');
+      }
     }
   });
 }
@@ -5386,6 +5424,12 @@ function openImgLightbox(src) {
 window.addEventListener('DOMContentLoaded', async () => {
   loadSettings();
   buildFormGrids();
+  document.querySelectorAll('input, textarea, select').forEach(el => {
+    el.setAttribute('autocomplete', 'off');
+    el.setAttribute('autocorrect', 'off');
+    el.setAttribute('autocapitalize', 'off');
+    el.setAttribute('spellcheck', 'false');
+  });
   initBiControls();
   await initDB();
   records = await dbGetAll();
